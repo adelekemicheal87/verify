@@ -1,0 +1,93 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(1, 182, 254);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative; 
+}
+.hold{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 40%;
+    height: auto;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: rgb(1, 182, 254);
+    box-shadow: 0 0 5px 0 aliceblue;
+    gap: 20px;
+    position: absolute;
+    top: 30vh;
+}
+.hd{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.hd button{
+    height: auto;
+    padding: 10px;
+    background-color: aliceblue;
+    border-radius: 5px;
+    border: 2px solid rgb(1, 182, 254);
+    outline: none;
+    color: rgb(1, 182, 254);
+}
+button:hover {
+    background-color: rgb(1, 182, 254);
+    color: aliceblue;
+    box-shadow: 0 0 5px 0;
+}
+.aliceblue{
+    color: aliceblue;
+}
+@media (max-width: 1000px) {
+    .hold{
+        width: 60%;
+    }
+}
+@media (max-width: 850px) {
+    .hold{
+        width: 70%;
+    }
+}
+@media (max-width: 700px) {
+    .hold{
+        width: 80%;
+    }
+}
+@media (max-width: 560px) {
+    .hold{
+        width: 90%;
+    }
+}
+@media (max-width: 420px) {
+    .hold{
+        width: 95%;
+        padding: 10px;
+    }
+    .hd button{
+        padding: 5px;
+    }
+    
+    .hold h2{
+        font-size: 12px;
+    }
+}
+@media (max-width: 320px) {
+    .hold{
+        width: 95%;
+    }
+    .hd button{
+        padding: 5px;
+    }
+    .hold h2{
+        font-size: 10px;
+    }
+}

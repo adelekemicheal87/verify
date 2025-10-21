@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alart-ass</title>
+    <link rel="stylesheet" href="Verify.css">
+</head>
+<body>
+    <div class="hold">
+    <span class="hd">    
+    <button onclick="Enter()"><h2>Add c💰sh</h2></button>
+    <button onclick="cancelAccount()"><h2>Exit</h2></button>
+    <button onclick="changeName()"><h2>Verify</h2></button>
+    </span>
+    <h2 id="visible"></h2>
+    </div>
+</body>
+</html>
+<script>
+    let cash = 'Add ca$h' 
+    function Enter() {
+        let aza =+ prompt('click (OK) to complete your payment 💲', cash);
+        if (aza === cash || !aza) {
+           alert('You add no payment ❌');
+        }
+        else {
+            alert('Payment successful ✅');
+            cash = aza.trim();
+        }      
+    }
+
+    function cancelAccount() {
+        let cancelConfirm = confirm('Exit your account Verification 🛑');
+        console.log(cancelConfirm);
+        if (cancelConfirm) {
+            alert('Verification Cancel ❌');
+        }         
+    }
+        let very = '********85'
+        let mine = document.getElementById('visible');
+        mine.innerHTML = `BVN: ${very}`;
+
+    function changeName() {
+        let azaPrompt = prompt('Add your BVN to verify your account', very);
+        console.log(azaPrompt);
+        if (azaPrompt.toLowerCase().trim() === very.toLowerCase() || azaPrompt === '') {
+            alert('Add your BVN number for verification 🪙');
+        }
+        else {
+            alert('Your details is under review, it would take us 24/48hrs to confirm your information...');
+            very = azaPrompt.trim();
+            mine.innerHTML = `BVN: ${very}`;
+            mine.className = 'aliceblue' 
+        }
+    }
+</script>
